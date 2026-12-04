@@ -64,7 +64,7 @@ rag-chatbot/
 └── README.md
 ```
 
-## 🔑 Getting a free Groq API key
+## 🔑 Using a free Groq API key
 
 This project uses [Groq](https://console.groq.com) for the LLM — it's free-tier
 friendly and very fast.
