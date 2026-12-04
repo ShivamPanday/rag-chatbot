@@ -1,9 +1,9 @@
 # 📚 Advanced RAG Chatbot
 
 A production-style Retrieval-Augmented Generation chatbot — not a basic
-"embed and cosine-similarity-search" tutorial. Upload multiple documents,
-ask questions across all of them in a real conversation, and get answers
-grounded in your documents with source citations.
+"embed and cosine-similarity-search" project. Uploaded multiple documents,
+asked questions across all of them in a real conversation, and got answers
+grounded in my documents with source citations.
 
 **Live demo:**  [RAG Chatbot App](https://rag-chatbot-shivampanday.streamlit.app/)
 
@@ -67,11 +67,7 @@ rag-chatbot/
 ## 🔑 Getting a free Groq API key
 
 This project uses [Groq](https://console.groq.com) for the LLM — it's free-tier
-friendly and very fast. No credit card needed for the free tier.
-
-1. Go to [console.groq.com](https://console.groq.com) and sign up
-2. Go to **API Keys** → **Create API Key**
-3. Copy the key (you won't be able to see it again)
+friendly and very fast.
 
 ## ⚙️ Setup
 
@@ -85,11 +81,9 @@ friendly and very fast. No credit card needed for the free tier.
 
 2. **Add your API key locally:**
 
-   Create a new folder '.streamlit':
-   ```bash
-   mkdir .streamlit
-   ```
-   Create a new file 'secrets.toml' in '.streamlit' folder, then open the 'secrets.toml' file and type this exactly one line shown below and paste your real Groq API key in there:
+   Created a new folder '.streamlit'
+   
+   Then, Created a new file 'secrets.toml' in '.streamlit' folder, then opened the 'secrets.toml' file and typed this exactly one line shown below and pasted my Groq API key in there:
    ```toml
    GROQ_API_KEY = "your-actual-key-here"
    ```
@@ -102,30 +96,30 @@ friendly and very fast. No credit card needed for the free tier.
    Opens at `http://localhost:8501`.
 
 4. **Use it:**
-   - Upload one or more PDF/DOCX/TXT files in the sidebar
-   - Click "Process documents" (embeds and indexes them — takes a few seconds)
-   - Ask questions in the chat box
-   - Expand "Sources used" under any answer to see which document/chunk it came from
+   - Uploaded one or more PDF/DOCX/TXT files in the sidebar
+   - Clicked "Process documents" (embeds and indexes them — took a few seconds)
+   - Asked questions in the chat box
+   - Expanded "Sources used" under any answer to see which document/chunk it came from
 
-## 🚀 Deploying for free (Streamlit Community Cloud)
+## 🚀 Deploying on Streamlit Community Cloud
 
-1. Push this folder to a public GitHub repo.
-2. Go to [share.streamlit.io](https://share.streamlit.io), sign in with
-   GitHub, click **New app**, select this repo, set main file to `app.py`.
-3. **Before deploying**, click **Advanced settings** and set the Python
+1. Pushed this folder to a public GitHub repo.
+2. Then, went to [share.streamlit.io](https://share.streamlit.io), signed in with
+   GitHub, clicked **New app**, selected this repo, set main file to `app.py`.
+3. **Before deploying**, clicked **Advanced settings** and set the Python
    version to **3.11** — this avoids a known issue where newer Python
    versions break some of this project's dependencies (see `runtime.txt`,
    which also pins this, as a second safety net).
 4. **Add your secret:** after deploying (or in Advanced settings before
-   deploying), go to your app's **Settings → Secrets** and paste:
+   deploying), went to my app's **Settings → Secrets** and pasted:
    ```toml
    GROQ_API_KEY = "your-actual-key-here"
    ```
    This is the cloud equivalent of your local `.streamlit/secrets.toml`.
-5. Deploy. First load will take a minute or two while it downloads the
+5. Deployed. First load took a minute or two while it downloaded the
    embedding and reranker models.
 
-## ✍️ Resume bullet (once deployed)
+## ✍️ Summary
 
 > Built an advanced RAG chatbot with hybrid retrieval (FAISS vector search
 > plus BM25, fused via Reciprocal Rank Fusion) and cross-encoder reranking,
